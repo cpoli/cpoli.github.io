@@ -12,10 +12,10 @@ import { formatCount, githubStars, monthlyDownloads } from '../lib/stats';
 const name = 'Charles Poli';
 const headline = 'Staff Data Scientist at Chainalysis';
 const pitch =
-  'Theoretical physicist turned data scientist, and author of eight open-source Python toolkits that teach science, engineering and finance through the history of their breakthroughs.';
+  'Theoretical physicist turned data scientist, and author of ten open-source Python toolkits that teach science, engineering, finance, security and AI through the history of their breakthroughs.';
 const title = `${name}, PhD · Data Scientist & Theoretical Physicist`;
 const description =
-  'Charles Poli, PhD, Staff Data Scientist at Chainalysis and theoretical physicist, author of open-source Python toolkits for science, engineering and finance.';
+  'Charles Poli, PhD, Staff Data Scientist at Chainalysis and theoretical physicist, author of open-source Python toolkits for science, engineering, finance, security and AI.';
 
 // Icons: Simple Icons (CC0), 24x24 paths.
 const links = [
@@ -26,23 +26,25 @@ const links = [
 
 const packageGroups = [
   {
-    title: 'Scientific toolkits',
-    items: [
-      { name: 'mathematicskit', alt: "Domain colouring of complex functions, from the mathematicskit gallery", repo: 'cpoli/mathematicskit', href: 'https://cpoli.github.io/mathematicskit/', text: 'Computational mathematics, from numerical analysis and linear algebra to dynamical systems, number theory and topology.' },
-      { name: 'physicskit', alt: "Billiard trajectory coloured by bounce index, from the physicskit gallery", repo: 'cpoli/physicskit', href: 'https://cpoli.github.io/physicskit/', text: 'Computational physics: general relativity, quantum mechanics, chaos, random matrix theory and condensed matter.' },
-      { name: 'chemistrykit', alt: "Van der Waals isotherms of CO2 near the critical point, from the chemistrykit gallery", repo: 'cpoli/chemistrykit', href: 'https://cpoli.github.io/chemistrykit/', text: 'Computational chemistry: reaction kinetics, thermodynamics, quantum chemistry, electrochemistry and spectroscopy.' },
-      { name: 'engineeringkit', alt: "Damped vibration of a mass-spring system, from the engineeringkit gallery", repo: 'cpoli/engineeringkit', href: 'https://cpoli.github.io/engineeringkit/', text: 'Computational engineering: structures, control systems, fluids, heat transfer, signal processing and reliability.' },
-      { name: 'earthsciencekit', alt: "Inertial ocean current spiralling under the Coriolis force, from the earthsciencekit gallery", repo: 'cpoli/earthsciencekit', href: 'https://cpoli.github.io/earthsciencekit/', text: 'Earth-system models: plate tectonics, seismology, climate, oceanography, hydrology and glaciology.' },
-      { name: 'financialkit', alt: "Simulated asset paths defaulting before maturity, from the financialkit gallery", repo: 'cpoli/financialkit', href: 'https://cpoli.github.io/financialkit/', text: 'Quantitative finance: option pricing, fixed income, stochastic volatility, credit, portfolio optimization and risk.' },
-      { name: 'blockchainkit', alt: "Connectivity threshold of a random peer-to-peer network, from the blockchainkit gallery", repo: 'cpoli/blockchainkit', href: 'https://cpoli.github.io/blockchainkit/', text: 'Cryptography and blockchain breakthroughs, explained through reproducible Python experiments.' },
-      { name: 'tbkit', alt: "Hofstadter's butterfly of a tight-binding flake, from the tbkit gallery", repo: 'cpoli/tbkit', href: '/projects/tbkit/', docs: 'https://cpoli.github.io/tbkit/', text: 'Build and solve tight-binding models.' },
-    ],
-  },
-  {
     title: 'PayPal open source',
     items: [
       { name: 'Iguanas', alt: 'Iguanas logo', repo: 'paypal/Iguanas', logo: true, href: '/projects/iguanas/', docs: 'https://paypal.github.io/Iguanas/', text: 'Fast, flexible generation and optimization of rule-based fraud detection systems.' },
       { name: 'Gators', alt: 'Gators logo', repo: 'paypal/Gators', logo: true, href: '/projects/gators/', docs: 'https://paypal.github.io/gators/', text: 'Feature engineering for machine-learning pipelines, built for fast real-time inference.' },
+    ],
+  },
+  {
+    title: 'Educational Python toolkits',
+    items: [
+      { name: 'mathematicskit', alt: "Domain colouring of complex functions, from the mathematicskit gallery", repo: 'cpoli/mathematicskit', href: 'https://cpoli.github.io/mathematicskit/', text: 'Computational mathematics, from numerical analysis and linear algebra to dynamical systems, number theory and topology.' },
+      { name: 'physicskit', alt: "Billiard trajectory coloured by bounce index, from the physicskit gallery", repo: 'cpoli/physicskit', href: 'https://cpoli.github.io/physicskit/', text: 'Computational physics: general relativity, quantum mechanics, chaos, random matrix theory and condensed matter.' },
+      { name: 'chemistrykit', alt: "Van der Waals isotherms of CO2 near the critical point, from the chemistrykit gallery", repo: 'cpoli/chemistrykit', href: 'https://cpoli.github.io/chemistrykit/', text: 'Computational chemistry: reaction kinetics, thermodynamics, quantum chemistry, electrochemistry and spectroscopy.' },
+      { name: 'earthsciencekit', alt: "Inertial ocean current spiralling under the Coriolis force, from the earthsciencekit gallery", repo: 'cpoli/earthsciencekit', href: 'https://cpoli.github.io/earthsciencekit/', text: 'Earth-system models: plate tectonics, seismology, climate, oceanography, hydrology and glaciology.' },
+      { name: 'engineeringkit', alt: "Damped vibration of a mass-spring system, from the engineeringkit gallery", repo: 'cpoli/engineeringkit', href: 'https://cpoli.github.io/engineeringkit/', text: 'Computational engineering: structures, control systems, fluids, heat transfer, signal processing and reliability.' },
+      { name: 'financialkit', alt: "Simulated asset paths defaulting before maturity, from the financialkit gallery", repo: 'cpoli/financialkit', href: 'https://cpoli.github.io/financialkit/', text: 'Quantitative finance: option pricing, fixed income, stochastic volatility, credit, portfolio optimization and risk.' },
+      { name: 'blockchainkit', alt: "Connectivity threshold of a random peer-to-peer network, from the blockchainkit gallery", repo: 'cpoli/blockchainkit', href: 'https://cpoli.github.io/blockchainkit/', text: 'Cryptography and blockchain breakthroughs, explained through reproducible Python experiments.' },
+      { name: 'cybersecuritykit', alt: "Al-Kindi's frequency analysis breaking a Caesar cipher, from the cybersecuritykit gallery", repo: 'cpoli/cybersecuritykit', href: 'https://cpoli.github.io/cybersecuritykit/', text: 'Cybersecurity through simulated experiments: classical and post-quantum cryptography, protocols, side channels, malware, detection and privacy.' },
+      { name: 'generativeaikit', alt: "Denoising diffusion sampling a ring of Gaussians, from the generativeaikit gallery", repo: 'cpoli/generativeaikit', href: 'https://cpoli.github.io/generativeaikit/', text: 'Language models and generative AI built from scratch in NumPy: n-grams, attention, diffusion, scaling laws, alignment and interpretability.' },
+      { name: 'tbkit', alt: "Hofstadter's butterfly of a tight-binding flake, from the tbkit gallery", repo: 'cpoli/tbkit', href: '/projects/tbkit/', docs: 'https://cpoli.github.io/tbkit/', text: 'Build and solve tight-binding models.' },
     ],
   },
 ];

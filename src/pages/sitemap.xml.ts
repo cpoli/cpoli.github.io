@@ -5,9 +5,11 @@ import type { APIRoute } from 'astro';
 const KITS = [
   'blockchainkit',
   'chemistrykit',
+  'cybersecuritykit',
   'earthsciencekit',
   'engineeringkit',
   'financialkit',
+  'generativeaikit',
   'mathematicskit',
   'physicskit',
   'tbkit',
